@@ -1,10 +1,15 @@
 import React from 'react'
+import { Routes, Route } from 'react-router-dom'
 import Landingpage from './components/Landingpage'
+import UploadSummarize from './components/UploadSummarize'
 
 const App = () => {
   return (
     <div>
-      <Landingpage/>
+      <Routes>
+        <Route path="/" element={<Landingpage />} />
+        <Route path="/summarize" element={<UploadSummarize />} />
+      </Routes>
     </div>
   )
 }
