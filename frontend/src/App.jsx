@@ -1,8 +1,11 @@
 import React from 'react'
+import Landingpage from './components/Landingpage'
 
 const App = () => {
   return (
-    <div>Appsdfjhsdl</div>
+    <div>
+      <Landingpage/>
+    </div>
   )
 }
 
