@@ -1,6 +1,8 @@
 import Navbar from "./Navbar";
+import { useNavigate } from "react-router-dom";
 
 const Landingpage = () => {
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-gradient-to-r from-purple-900 via-blue-900 to-gray-900 text-white font-sans">
       {/* Navbar */}
@@ -22,7 +24,7 @@ const Landingpage = () => {
           <button className="bg-lime-400 text-black font-medium px-6 py-3 rounded-full hover:bg-lime-300">
             Get Started →
           </button>
-          <button className="bg-gray-800 text-gray-200 px-6 py-3 rounded-full hover:bg-gray-700">
+          <button onClick={() => navigate('/summarize')} className="bg-gray-800 text-gray-200 px-6 py-3 rounded-full hover:bg-gray-700">
             Read Documentation
           </button>
         </div>
